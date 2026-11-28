@@ -1,0 +1,9 @@
+{
+  "name": "龙哥不懂代码",
+  "style": "二维粗笔刷，保留发梢飞白，主色为黑白、钴蓝和朱红",
+  "reference_image": "assets/character-reference-clean.png",
+  "character_notes": "assets/character-spec.md",
+  "turnaround_image": "assets/character-sheet.png",
+  "cover_size": [2500, 1000],
+  "body_size": [2500, 1000]
+}

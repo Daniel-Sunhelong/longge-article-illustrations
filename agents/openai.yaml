@@ -1,4 +1,4 @@
 interface:
   display_name: "龙哥不懂代码 · 文章配图"
-  short_description: "用龙哥定稿形象，为 X 长文制作统一 5:2 的顶图和正文插图"
-  default_prompt: "使用 $longge-article-illustrations 为这篇文章生成顶图和正文插图。"
+  short_description: "用龙哥或自己的角色给文章配图，顶图和正文插图可分别设定尺寸"
+  default_prompt: "使用 $longge-article-illustrations 给这篇文章配图，沿用我指定的角色配置。"
